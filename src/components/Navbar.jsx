@@ -8,11 +8,11 @@ export default function Navbar() {
       <div className="flex items-center gap-4">
         <h1 className="text-red-500 font-bold">LISA VIRTUAL</h1>
 
-        <span className="text-xs bg-zinc-800 px-2 py-1 rounded">
+        <span className="text-xs hidden lg:block bg-zinc-800 px-2 py-1 rounded">
           NOT LOGGED IN
         </span>
 
-        <select className="bg-zinc-800 text-sm px-2 py-1 rounded">
+        <select className="bg-zinc-800 hidden lg:block text-sm px-2 py-1 rounded">
           <option>STARTER</option>
           <option>PRO</option>
           <option>PERFORMANCE</option>
@@ -20,7 +20,7 @@ export default function Navbar() {
       </div>
 
       {/* Center Deck Indicators */}
-      <div className="flex gap-1">
+      <div className="lg:flex hidden  gap-1">
         {[1,2,3,4].map((i)=>(
           <div
             key={i}

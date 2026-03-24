@@ -19,7 +19,7 @@ const Mixer = ({ analyserA, analyserB, gainA, gainB, eqA, eqB, masterGainRef, au
     }, [cross, gainA, gainB]);
 
     return (
-        <div className="bg-gray-950 p-4 ml-5 shadow-xl">
+        <div className="bg-gray-950 p-4 -ml-4 lg:ml-5 shadow-xl">
             <h2 className="text-center text-gray-400 mb-4">MIXER</h2>
 
             {/* EQ Knobs */}
@@ -46,7 +46,7 @@ const Mixer = ({ analyserA, analyserB, gainA, gainB, eqA, eqB, masterGainRef, au
             </div>
 
             {/* Audio Meters + MASTER Volume */}
-            <div className="flex justify-between my-4">
+            <div className="flex gap-12 ml-6 lg:ml-0 lg:justify-between my-4">
                 <AudioMeter analyser={analyserA} style={{ opacity: gainA?.gain.value }} />
 
                 <Volume

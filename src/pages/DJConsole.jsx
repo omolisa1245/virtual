@@ -74,10 +74,10 @@ export default function DJConsole() {
   const handleLoadTrack = (track) => setCurrentTrack(track);
 
   return (
-    <div className="h-screen bg-black text-white flex flex-col">
+    <div className="h-screen w-screen bg-black text-white flex flex-col">
 
       {/* 🔝 TOP: DECKS + MIXER */}
-      <div className="grid grid-cols-3 flex-1">
+      <div className="grid grid-cols-1 xl:grid-cols-3 flex-1">
         {/* DECK A */}
         <div className="bg-gray-900 p-4">
           <Deck
@@ -124,7 +124,7 @@ export default function DJConsole() {
       </div>
 
       {/* 🔽 BOTTOM: FULL MUSIC BROWSER */}
-      <div className="h-full flex border-t border-gray-800">
+      <div className="h-full grid grid-cols-2 xl:grid-cols-3 flex-1 border-t border-gray-800">
         <Sidebar onFilesLoaded={(newSongs) => setSongs((prev) => [...prev, ...newSongs])} />
 
         <TrackList
